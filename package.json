@@ -1,0 +1,12 @@
+{
+  "name": "uber-trip-service",
+  "version": "1.0.0",
+  "description": "Microservice for handling Uber ride requests",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1"
+  }
+}
